@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Ravi Tej | E-Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:linear-gradient(120deg,#e3f2fd,#fff);color:#333;transition:.3s}
+    body.dark{background:#121212;color:#eee}
+
+    header{background:linear-gradient(135deg,#0d47a1,#1976d2);color:#fff;text-align:center;padding:40px 20px;position:relative}
+
+    .toggle-btn{position:absolute;right:20px;top:20px;background:#fff;border:none;padding:8px 12px;border-radius:20px;cursor:pointer}
+
+    .profile-img{width:140px;height:140px;border-radius:50%;border:5px solid #fff;box-shadow:0 0 20px rgba(0,0,0,.3);margin-bottom:10px}
+
+    .typing{font-weight:600;color:#ffeb3b}
+
+    .social-icons a{color:#fff;margin:0 10px;font-size:1.4rem}
+
+    .resume-btn{display:inline-block;margin-top:10px;padding:8px 16px;background:#ffeb3b;color:#000;border-radius:20px;text-decoration:none;font-weight:600}
+
+    nav{display:flex;justify-content:center;flex-wrap:wrap;background:#1565c0;padding:10px}
+    nav a{color:#fff;margin:10px;text-decoration:none}
+
+    .container{max-width:1100px;margin:auto;padding:20px}
+
+    .card{background:#fff;border-radius:15px;padding:20px;margin:20px 0;box-shadow:0 10px 25px rgba(0,0,0,.1);transition:.3s}
+    body.dark .card{background:#1e1e1e}
+    .card:hover{transform:translateY(-8px)}
+
+    h2{color:#0d47a1}
+    body.dark h2{color:#90caf9}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+
+    /* Counters */
+    .counter-box{text-align:center}
+    .counter{font-size:2rem;font-weight:bold;color:#1976d2}
+
+    /* Skills */
+    .bar{background:#ddd;border-radius:20px;overflow:hidden}
+    .progress{height:10px;background:linear-gradient(90deg,#1976d2,#42a5f5);width:0;animation:load 2s forwards}
+
+    /* Contact */
+    form input,form textarea{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #ccc}
+    form button{background:#1976d2;color:#fff;padding:10px;border:none;border-radius:8px;cursor:pointer}
+
+    footer{text-align:center;padding:15px;background:#0d47a1;color:#fff}
+
+    @keyframes load{to{width:var(--width)}}
+  </style>
+</head>
+<body>
+
+<header>
+  <button class="toggle-btn" onclick="toggleDarkMode()">🌙</button>
+  <img src="profile.jpg" class="profile-img">
+  <h1>Sri Ravi Tej Bobba</h1>
+  <p>I am <span class="typing" id="typing"></span></p>
+
+  <a href="resume.pdf" download class="resume-btn"><i class="fa fa-download"></i> Download Resume</a>
+
+  <div class="social-icons">
+    <a href="https://github.com/Ravi-186" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/sri-ravi-tej-bobba-4b6719358" target="_blank"><i class="fab fa-linkedin"></i></a>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#stats">Stats</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="card" id="about">
+  <h2>About Me</h2>
+  <p>I am a second-year Computer Science Engineering student with a strong passion for software development and cybersecurity. I enjoy building applications, exploring new technologies, and solving real-world problems through code.
+
+With a growing interest in ethical hacking, network security, and secure system design, I am continuously learning to strengthen my technical and analytical skills. I aim to develop secure, efficient, and scalable solutions while staying updated with the latest advancements in technology.</p>
+</div>
+
+<div class="card" id="stats">
+  <h2>My Stats</h2>
+  <div class="grid">
+    <div class="counter-box"><div class="counter" data-target="5">0</div><p>Projects</p></div>
+    <div class="counter-box"><div class="counter" data-target="10">0</div><p>Skills</p></div>
+    <div class="counter-box"><div class="counter" data-target="3">0</div><p>Certifications</p></div>
+  </div>
+</div>
+
+<div class="card" id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Marketplace</h3>
+      <p>Django-based car & bike marketplace with login, listings, and search.</p>
+    </div>
+
+    <div class="card">
+      <h3>DVWA Security Testing</h3>
+      <p>Explored vulnerabilities like SQL Injection and XSS using DVWA.</p>
+    </div>
+
+    <div class="card">
+      <h3>Drone Project</h3>
+      <p>Designed and developed a drone system for real-time monitoring and control.</p>
+      <ul>
+        <li>Technologies: Arduino / Embedded Systems</li>
+        <li>Features: Remote control, live monitoring</li>
+        <li>Role: Team member (hardware + integration)</li>
+      </ul>
+      <img src="drone.jpg" style="width:100%;border-radius:10px;margin-top:10px">
+    </div>
+
+  </div>
+</div>
+
+<div class="card" id="certifications">
+  <h2>Certifications</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Flutter</h3>
+      <p>Completed from Udemy</p>
+      <img src="cert1.jpeg" style="width:100%;border-radius:10px;margin-top:10px">
+    </div>
+
+    <div class="card">
+      <h3>Cambridge C1</h3>
+      <p>Completed the Cambridge English Empower course and earned a C1 level certification from University of Cambridge, showcasing advanced English proficiency in speaking, writing, and comprehension.</p>
+      <img src="cert2.jpg" style="width:100%;border-radius:10px;margin-top:10px">
+    </div>
+  </div>
+</div>
+
+<div class="card" id="internships">
+  <h2>Internships & Workshops</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Python Full Stack Intern</h3>
+      <p>Worked on frontend and backend using HTML, CSS, Django.</p>
+      <img src="intern1.jpg" style="width:100%;border-radius:10px;margin-top:10px">
+    </div>
+
+    <div class="card">
+      <h3>Successfully attended a 3-hour intensive workshop on Artificial Intelligence conducted by GrowthSchool, gaining insights into AI fundamentals, real-world applications, and emerging trends.</h3>
+     
+    </div>
+  </div>
+</div>
+
+<div class="card" id="skills">
+  <h2>Skills</h2>
+  <p>C++</p>
+  <div class="bar"><div class="progress" style="--width:80%"></div></div>
+
+  <p>Python</p>
+  <div class="bar"><div class="progress" style="--width:75%"></div></div>
+</div>
+
+<div class="card" id="contact">
+  <h2>Contact</h2>
+  <form action="https://formspree.io/f/your-id" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="4"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+</div>
+
+<footer>
+  <p>© 2026 Sri Ravi Tej</p>
+</footer>
+
+<script>
+function toggleDarkMode(){document.body.classList.toggle("dark")}
+
+// Typing animation
+const text=["a Developer","a Programmer","a Tech Enthusiast"];
+let i=0,j=0,current="",isDeleting=false;
+function type(){
+  if(i<text.length){
+    if(!isDeleting && j<=text[i].length){current=text[i].substring(0,j++);} 
+    else if(isDeleting && j>=0){current=text[i].substring(0,j--);} 
+    document.getElementById("typing").innerText=current;
+    if(j==text[i].length) isDeleting=true;
+    if(j==0){isDeleting=false;i++;}
+  }else{i=0}
+  setTimeout(type,100);
+}
+type();
+
+// Counter animation
+const counters=document.querySelectorAll('.counter');
+counters.forEach(counter=>{
+  const update=()=>{
+    const target=+counter.getAttribute('data-target');
+    const count=+counter.innerText;
+    const inc=target/100;
+    if(count<target){counter.innerText=Math.ceil(count+inc);setTimeout(update,20);}else{counter.innerText=target;}
+  };
+  update();
+});
+</script>
+
+</body>
+</html>
